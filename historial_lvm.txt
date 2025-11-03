@@ -1,0 +1,65 @@
+    1  lsblk
+    2  sudo fdisk /dev/sdd
+    3  sudo fdisk -l /dev/sdc
+    4  sudo fdisk -l /dev/sdd
+    5  sudo fdisk /dev/sdd
+    6  free
+    7  -h
+    8  free -h
+    9  sudo mkswap /dev/sdd1
+   10  free -h
+   11  sudo swapon /dev/sdd1
+   12  free -h
+   13  swapon -s
+   14  cat /proc/swaps
+   15  sudoo fdisk /dev/sdc
+   16  sudo fdisk /dev/sdc
+   17  sudo wipefs -a /devv/sdc1
+   18  sudo pvcreate /dev/sdd2 /dev/sdd3 /dev/sdd5 /dev/sdd6 /dev/sdc1 /dev/sdc2
+   19  sudo pvs
+   20  sudo vvgcreate vvg_datos /dev/sdc1 /devv/sdd2
+   21  sudo vgcreate vvg_datos /dev/sdc1 /devv/sdd2
+   22  sudo vgcreate vvg_datos /dev/sdc1 /dev/sdd2
+   23  sudo vgcreate vg_datos /dev/sdc1 /dev/sdd2
+   24  sudo vgs
+   25  pvs
+   26  sudo pvs
+   27  sudo vgcreate vg_web /de/sdc2
+   28  sudo vgcreate vg_web /dev/sdc2
+   29  sudo pvs
+   30  sudo lvcreate -L 1G vg_web -n lv_web1
+   31  sudo lvcreate -L 512M vg_web -n lv_web2
+   32  sudo lvcreate -L 512M vg_web -n lv_web3
+   33  sudo lvs
+   34  sudo pvs
+   35  sudo fdisk -l
+   36  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web1
+   37  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web2
+   38  sudo mkfs.ext4 /dev/mapper/vg_web-lv_web3
+   39  git config --global user.email nicolassatero@gmail.com
+   40  git config --global user.name Nicolas Franco
+   41  ssh-keygen -t ed25519
+   42  cd .ssh
+   43  ls -l
+   44  cat id_ed25519
+   45  ls .l
+   46  tree
+   47  exit
+   48  cd .ssh
+   49  ls -la
+   50  cat id_ed25519.pub
+   51  https://github.com/nicolassatero-blip/TP2_AySO_Franco_Nicolas.git
+   52  https://github.com/nicolassatero-blip/TP2_AySO_Franco_Nicolas.githttps://github.com/nicolassatero-blip/TP2_AySO_Franco_Nicolas.git https://github.com/nicolassatero-blip/TP2_AySO_Franco_Nicolas.git
+   53  git remote add origin git@github.com:nicolassatero-blip/TP2_AySO_Franco_Nicolas.gitgit remote add origin git@github.com:nicolassatero-blip/TP2_AySO_Franco_Nicolas.git g
+   54  git remote add origin git@github.com:nicolassatero-blip/TP2_AySO_Franco_Nicolas.git
+   55  git clone git@github.com:nicolassatero-blip/TP2_AySO_Franco_Nicolas.git
+   56  ls -l
+   57  exit
+   58  ls -l
+   59  cd .ssh
+   60  ls -l
+   61  cd TP2_AySO_Franco_Nicolas/
+   62  sudo pvs > pvs.txt
+   63  sudo vgs > vgs.txt
+   64  sudo lvs > lvs.txt
+   65  history > historial_lvm.txt
